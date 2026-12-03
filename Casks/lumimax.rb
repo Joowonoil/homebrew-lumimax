@@ -1,6 +1,6 @@
 cask "lumimax" do
-  version "2.0.1"
-  sha256 "283f9f30204b3eb1ec766fee0c2b53a586d838d4ddd2a6e2c8b515b043ad83e1"
+  version "2.0.2"
+  sha256 "e11fd33ab1bf8250fd82def8f51468d05c8865cd2088a2b1622e029a2ed8c3f5"
 
   url "https://github.com/Joowonoil/LumiMax/releases/download/v#{version}/LumiMax.dmg",
       verified: "github.com/Joowonoil/LumiMax/"
